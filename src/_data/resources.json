@@ -1807,7 +1807,13 @@
 			"description": "Defining Acrobat PDF accessibility.",
 			"additional": "WebAIM",
 			"url": "https://webaim.org/techniques/acrobat/"
-		}
+		},
+				{
+			"title": "Accessibility Notebook",
+			"description": "A weekly newsletter with accessibility news from around the world, useful resources and a short personal note. Recent issues also have an Easy Read version.",
+			"additional": "Utku Demiryakan",
+			"url": "https://accessibilitynotebook.com/"
+		},
 	],
 	"podcasts": [
 		{
